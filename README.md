@@ -1,11 +1,11 @@
 ### I'm the guy that upkeeps the Re:Fined Project's guides.
 
-I also enjoy copious amounts of FINAL FANTASY XIV Online, and TEKKEN.
+I also enjoy copious amounts of FINAL FANTASY XIV Online, KINGDOM HEARTS, and TEKKEN.
 
 ----
 ### System Information
--  **OS:** Nobara Linux 43 (KDE Plasma Desktop Edition) x86_64  
-- **Kernel:** Linux 7.0.0-200.nobara.fc43.x86_64
+-  **OS:** Nobara Linux 44 (KDE Plasma Desktop Edition) x86_64
+- **Kernel:** Linux 7.1.3-200.nobara.fc44.x86_64
 
 ----
 
@@ -16,7 +16,7 @@ I also enjoy copious amounts of FINAL FANTASY XIV Online, and TEKKEN.
 ----
 
 ### Desktop Environment
-- **DE:** KDE Plasma 6.6.2  
+- **DE:** KDE Plasma 6.7.2  
 - **WM:** KWin (Wayland)  
 ----
 

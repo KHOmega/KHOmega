@@ -2,10 +2,12 @@
 
 I also enjoy copious amounts of FINAL FANTASY XIV Online, KINGDOM HEARTS, and TEKKEN.
 
+If you're looking for up-to-date modding guides regarding KINGDOM HEARTS on Windows/Linux, please vist my repository by [clicking here](https://codeberg.org/KHOmega/KH-Mods-Setup).
+
 ----
 ### System Information
--  **OS:** Nobara Linux 44 (KDE Plasma Desktop Edition) x86_64
-- **Kernel:** Linux 7.1.3-200.nobara.fc44.x86_64
+-  **OS:** Nobara Linux 44 (KDE Plasma Desktop Edition) x86_64  
+- **Kernel:** Linux 7.2.11-200.nobara.fc44.x86_64  
 
 ----
 
@@ -16,7 +18,7 @@ I also enjoy copious amounts of FINAL FANTASY XIV Online, KINGDOM HEARTS, and TE
 ----
 
 ### Desktop Environment
-- **DE:** KDE Plasma 6.7.2  
+- **DE:** KDE Plasma 6.7.5  
 - **WM:** KWin (Wayland)  
 ----
 
@@ -26,28 +28,11 @@ I also enjoy copious amounts of FINAL FANTASY XIV Online, KINGDOM HEARTS, and TE
 - **CPU Cooler:** Thermalright Frozen Edge 69 CFM Liquid CPU Cooler  
 - **GPU:** ASRock Challenger Radeon RX 9070 XT 16 GB Video Card  
 - **Memory:** G.Skill Ripjaws M5 Neo RGB 32 GB (2 x 16 GB) DDR5-6000 CL36 Memory  
-- **Case:** NZXT H5 Flow (2024) ATX Mid Tower Case
-- **PSU:** Corsair RM1000e (2023) 1000 W 80+ Gold Certified Fully Modular ATX Power Supply
+- **Case:** NZXT H5 Flow (2024) ATX Mid Tower Case  
+- **PSU:** Corsair RM1000e (2023) 1000 W 80+ Gold Certified Fully Modular ATX Power Supply  
 ----
 
 ### Contact
 
-- Twitter: @KHOmega  
+- Twitter: [@KHOmega](https://x.com/KHOmega)  
 - Discord: KHOmega  
-
-----
-
-<!--
-**KHOmega/KHOmega** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->

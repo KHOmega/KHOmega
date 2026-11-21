@@ -13,7 +13,7 @@ If you're looking for up-to-date modding guides regarding KINGDOM HEARTS on Wind
 
 ### Display
 - **Display (GS34WQC):** 3440x1440 in 34", 120 Hz  
-- **Display (INSIGNIA-TV)**: 3840x2160 in 55", 60 Hz  
+- **Display (INSIGNIA-TV)**: 3840x2160 in 58", 60 Hz  
 - **Display (PM1562):** 1920x1080 in 16", 60 Hz  
 ----
 

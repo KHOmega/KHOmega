@@ -7,7 +7,7 @@ If you're looking for up-to-date modding guides regarding KINGDOM HEARTS on Wind
 ----
 ### System Information
 -  **OS:** Nobara Linux 44 (KDE Plasma Desktop Edition) x86_64  
-- **Kernel:** Linux 7.3.7-201.eac.nobara.fc44.x86_64  
+- **Kernel:** Linux 7.3.7-201.nobara.fc44.x86_64  
 
 ----
 
